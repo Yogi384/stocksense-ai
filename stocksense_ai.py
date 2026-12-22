@@ -14,7 +14,7 @@ def format_rupiah(angka):
 
 
 
-# 1. MESIN PREDIKSI LIGHTGBM (BERBASIS RATA-RATA JUAL/HARI)
+# 1. MESIN LIGHTGBM (BERBASIS RATA-RATA JUAL/HARI)
 @st.cache_resource
 def load_lgbm_model():
     """
@@ -218,7 +218,7 @@ def hitung_efisiensi_stok(
 
 # ANTARMUKA PENGGUNA (UI)
 st.title("StockSense AI — Efisiensi Stok Retail")
-st.caption("Prediksi permintaan harian berbasis LightGBM dan rekomendasi jumlah restock otomatis.")
+st.caption("rekomendasi jumlah restock otomatis berbasis Lightbgm.")
 
 model = load_lgbm_model()
 
