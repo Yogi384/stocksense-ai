@@ -288,7 +288,7 @@ st.sidebar.caption(f"Anggaran aktif: **{format_rupiah(total_budget)}**")
 
 lead_time = st.sidebar.slider("Lead Time Supplier (hari)", 1, 7, 2)
 moq = st.sidebar.number_input("MOQ Supplier (unit)", min_value=1, max_value=50, value=1, step=1)
-shelf_capacity = st.sidebar.number_input("Kapasitas Maksimal Rak / SKU", min_value=1, max_value=500, value=100, step=1)
+shelf_capacity = st.sidebar.number_input("Kapasitas Maksimal Rak / SKU", min_value=1, max_value=500, value=1, step=1)
 
 st.sidebar.divider()
 st.sidebar.header("Pengaturan K-Means Clustering")
@@ -325,9 +325,9 @@ edited_df = st.data_editor(
         "Produk": st.column_config.TextColumn("Nama Produk", required=True),
         "Perishable": st.column_config.CheckboxColumn("Mudah Rusak?", default=False),
         "Stok Saat Ini": st.column_config.NumberColumn("Stok Saat Ini (unit)", min_value=0, step=1, default=0),
-        "Harga Modal (Rp)": st.column_config.NumberColumn("Harga Modal (Rp)", min_value=100, step=500, default=15000),
-        "Masa Simpan (Hari)": st.column_config.NumberColumn("Masa Simpan (Hari)", min_value=1, step=1, default=30),
-        "Rata-rata Jual/Hari": st.column_config.NumberColumn("Rata-rata Jual/Hari", min_value=0.1, step=0.5, default=10.0),
+        "Harga Modal (Rp)": st.column_config.NumberColumn("Harga Modal (Rp)", min_value=100, step=500, default=0),
+        "Masa Simpan (Hari)": st.column_config.NumberColumn("Masa Simpan (Hari)", min_value=1, step=1, default=0),
+        "Rata-rata Jual/Hari": st.column_config.NumberColumn("Rata-rata Jual/Hari", min_value=0.1, step=0.5, default=0.0),
     }
 )
 
